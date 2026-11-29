@@ -1,10 +1,9 @@
-## Avalonia.GIF
+# Avalonia.GIF
 
-GIF image renderer and player for Avalonia UI Framework.
+Отрисовка и воспроизведение GIF в приложениях на Avalonia UI.
 
-This is ZeroFantom's modified fork of [AvaloniaUI/Avalonia.GIF](https://github.com/AvaloniaUI/Avalonia.GIF). The upstream library and its original authors retain credit, including Jumar Macato (MIT). The exact scope of local modifications is pending comparison with upstream.
+Это форк [AvaloniaUI/Avalonia.GIF](https://github.com/AvaloniaUI/Avalonia.GIF) в аккаунте ZeroFantom. Исходная библиотека и её авторы, в том числе Jumar Macato, сохраняют авторство. Точный объём изменений в форке ещё предстоит сверить с оригиналом.
 
-[Original license](LICENSE.md).
+[Лицензия MIT](LICENSE.md)
 
-![demo](./demo.gif)
- 
+![Демонстрация GIF](./demo.gif)
